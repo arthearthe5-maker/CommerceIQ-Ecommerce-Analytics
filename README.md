@@ -1,15 +1,18 @@
-# E-commerce Sales and Customer Analysis
+
 # Commerce IQ – E-commerce Sales & Customer Analytics
 
-\<p align="center">   \<strong>Turning E-commerce Data into Business Insights\</strong> \</p>
+**Turning E-commerce Data into Business Insights**
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-Data%20Analysis-blue?logo=python](https://img.shields.io/badge/Python-Data%20Analysis-blue?logo=python)" />   \<img src="[https://img.shields.io/badge/Pandas-Data%20Cleaning-150458?logo=pandas](https://img.shields.io/badge/Pandas-Data%20Cleaning-150458?logo=pandas)" />   \<img src="[https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit)" />   \<img src="[https://img.shields.io/badge/Plotly-Visualization-3F4F75?logo=plotly](https://img.shields.io/badge/Plotly-Visualization-3F4F75?logo=plotly)" />   \<img src="[https://img.shields.io/badge/Status-Completed-success](https://img.shields.io/badge/Status-Completed-success)" /> \</p>
+![Python](https://img.shields.io/badge/Python-Data_Analysis-blue?logo=python)
+![Pandas](https://img.shields.io/badge/Pandas-Data_Cleaning-150458?logo=pandas)
+![Streamlit](https://img.shields.io/badge/Streamlit-Web_App-FF4B4B?logo=streamlit)
+![Plotly](https://img.shields.io/badge/Plotly-Visualization-3F4F75?logo=plotly)
+![Status](https://img.shields.io/badge/Status-Completed-success)
 
-\<p align="center">
-&#x20; \<a href="[https://commerceiq-ecommerce-analytics-tzbosbmw3dxgodtelfsfft.streamlit.app/](https://commerceiq-ecommerce-analytics-tzbosbmw3dxgodtelfsfft.streamlit.app/)">
-&#x20;   🚀 VIEW LIVE DASHBOARD
-&#x20; \</a>
-\</p>
+[🚀 VIEW LIVE DASHBOARD](https://commerceiq-ecommerce-analytics-tzbosbmw3dxgodtelfsfft.streamlit.app/)
+
+---
+
 
 
 An end-to-end data analytics project that explores e-commerce order data to understand sales performance, product and category contribution, customer purchasing behaviour, payment preferences, order fulfilment, and shipping performance.
