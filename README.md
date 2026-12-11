@@ -10,7 +10,7 @@ The project combines **Python-based data cleaning and exploratory data analysis*
   </a>
 </p>
 
-![Commerce IQ Streamlit dashboard](images/Ecommerce_Streamlit_Dashboard.webp)
+![Commerce IQ Streamlit dashboard](images/Ecommerce_Streamlit_Dashboard.png)
 
 ---
 
