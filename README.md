@@ -292,43 +292,43 @@ The following seven chart images are included in the project.
 
 Shows delivered revenue by product category and highlights the categories contributing the most sales.
 
-![Category-wise Sales Analysis](charts/Category_Sales.webp)
+![Category-wise Sales Analysis](charts/Category_Sales.png)
 
 ### 2. Monthly Revenue Trend
 
 Shows how delivered revenue changes month by month over the dataset period.
 
-![Monthly Revenue Trend](charts/Monthly_Revenue.webp)
+![Monthly Revenue Trend](charts/Monthly_Revenue.png)
 
 ### 3. Top 10 Products by Revenue
 
 Compares the ten products with the highest delivered revenue.
 
-![Top 10 Products](charts/Top_10_Products.webp)
+![Top 10 Products](charts/Top_10_Products.png)
 
 ### 4. Payment Method Distribution
 
 Shows the share of orders by payment method.
 
-![Payment Method Distribution](charts/Payment_Methods.webp)
+![Payment Method Distribution](charts/Payment_Methods.png)
 
 ### 5. Order Status Distribution
 
 Compares delivered, shipped, cancelled, and returned orders.
 
-![Order Status Distribution](charts/Order_Status.webp)
+![Order Status Distribution](charts/Order_Status.png)
 
 ### 6. Category-wise Sales vs Profit
 
 Compares delivered sales and profit across product categories.
 
-![Sales vs Profit](charts/Sales_vs_Profit.webp)
+![Sales vs Profit](charts/Sales_vs_Profit.png)
 
 ### 7. Top 10 Customers by Spending
 
 Highlights the ten customers with the highest delivered-order spending.
 
-![Top 10 Customers](charts/Top_10_Customers.webp)
+![Top 10 Customers](charts/Top_10_Customers.png)
 
 ### Additional exploratory analysis in the notebook
 
@@ -360,7 +360,7 @@ The project includes an interactive web application named **Commerce IQ**.
 **Live dashboard:**  
 [Open Commerce IQ – E-commerce Analytics](https://commerceiq-ecommerce-analytics-tzbosbmw3dxgodtelfsfft.streamlit.app/)
 
-![Commerce IQ interactive dashboard screenshot](images/Ecommerce_Streamlit_Dashboard.webp)
+![Commerce IQ interactive dashboard screenshot](images/Ecommerce_Streamlit_Dashboard.png)
 
 ### Dashboard pages
 
