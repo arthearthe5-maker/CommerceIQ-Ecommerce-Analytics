@@ -539,11 +539,7 @@ http://localhost:8501
 ---
 
 ## Author
-
-**E-commerce Sales and Customer Analysis**  
-A data analytics portfolio project built using Python, Pandas, NumPy, Matplotlib, Seaborn, Streamlit, Plotly, and Excel.
-
-**Project focus:** Data cleaning · Exploratory data analysis · Business analytics · Data visualization · Interactive dashboard development
+**Arthe** | [LinkedIn](www.linkedin.com/in/arthe-ravi-a550022a8) | [GitHub](https://github.com/Bharath-bk-spec)
 
 ---
 
