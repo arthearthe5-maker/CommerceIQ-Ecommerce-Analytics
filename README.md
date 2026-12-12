@@ -539,7 +539,7 @@ http://localhost:8501
 ---
 
 ## Author
-**Arthe** | [LinkedIn](www.linkedin.com/in/arthe-ravi-a550022a8) | [GitHub](https://github.com/Bharath-bk-spec)
+**Arthe** | [LinkedIn](www.linkedin.com/in/arthe-ravi-a550022a8) | [GitHub](https://github.com/arthearthe5-maker)
 
 ---
 
